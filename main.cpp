@@ -11,6 +11,8 @@ static void run_ops() {
     find_maximal_square_area();
     list_euler_totient_table();
     sum_squares();
+    replace_digits_with_shifted_letters();
+    compute_cumulative_distribution();
 }
 
 int main() {

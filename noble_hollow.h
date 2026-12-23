@@ -8,5 +8,7 @@ void decode_balanced_ternary();
 void find_maximal_square_area();
 void list_euler_totient_table();
 void sum_squares();
+void replace_digits_with_shifted_letters();
+void compute_cumulative_distribution();
 
 #endif

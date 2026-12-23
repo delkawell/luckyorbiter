@@ -45,3 +45,26 @@ void sum_squares() {
     for (int i = -5; i <= 5; ++i) acc += i * i;
     (void)acc;
 }
+
+void replace_digits_with_shifted_letters() {
+    std::string s = "a1c1e1";
+    for (std::size_t i = 1; i < s.size(); i += 2) {
+        if (s[i] >= '0' && s[i] <= '9') {
+            int shifted = s[i - 1] + (s[i] - '0');
+            s[i] = static_cast<char>(shifted > 'z' ? 'z' : shifted);
+        }
+    }
+    (void)s;
+}
+
+void compute_cumulative_distribution() {
+    std::vector<int> freq = {2, 5, 3, 7, 1};
+    std::vector<int> cumulative;
+    int running = 0;
+    for (int f : freq) {
+        running += f;
+        cumulative.push_back(running);
+    }
+    double below_median_fraction = running > 0 ? static_cast<double>(cumulative[1]) / running : 0.0;
+    (void)below_median_fraction;
+}
