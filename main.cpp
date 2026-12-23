@@ -13,6 +13,8 @@ static void run_ops() {
     sum_squares();
     replace_digits_with_shifted_letters();
     compute_cumulative_distribution();
+    detect_semiprime();
+    count_sign_changes();
 }
 
 int main() {

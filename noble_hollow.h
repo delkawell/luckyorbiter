@@ -10,5 +10,7 @@ void list_euler_totient_table();
 void sum_squares();
 void replace_digits_with_shifted_letters();
 void compute_cumulative_distribution();
+void detect_semiprime();
+void count_sign_changes();
 
 #endif

@@ -68,3 +68,26 @@ void compute_cumulative_distribution() {
     double below_median_fraction = running > 0 ? static_cast<double>(cumulative[1]) / running : 0.0;
     (void)below_median_fraction;
 }
+
+void detect_semiprime() {
+    int n = 91;
+    int omega = 0, rest = n;
+    for (int p = 2; p * p <= rest && omega <= 2; ++p) {
+        while (rest % p == 0) { rest /= p; ++omega; }
+    }
+    if (rest > 1) ++omega;
+    bool semiprime = (omega == 2);
+    (void)semiprime;
+}
+
+void count_sign_changes() {
+    std::vector<int> series = {3, -1, -2, 4, 0, 5, -6, -7, 8};
+    int changes = 0, last_sign = 0;
+    for (int v : series) {
+        if (v == 0) continue;
+        int sign = v > 0 ? 1 : -1;
+        if (last_sign != 0 && sign != last_sign) ++changes;
+        last_sign = sign;
+    }
+    (void)changes;
+}
