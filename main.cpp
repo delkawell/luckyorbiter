@@ -18,6 +18,8 @@ static void run_ops() {
     test_points_same_side();
     reduce_matrix_row_echelon();
     detect_moran_number();
+    encode_utf8_codepoint();
+    compute_second_largest();
 }
 
 int main() {

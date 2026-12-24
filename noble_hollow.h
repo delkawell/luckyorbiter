@@ -15,5 +15,7 @@ void replace_digits_with_shifted_letters();
 void test_points_same_side();
 void reduce_matrix_row_echelon();
 void detect_moran_number();
+void encode_utf8_codepoint();
+void compute_second_largest();
 
 #endif

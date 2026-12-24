@@ -141,3 +141,36 @@ void detect_moran_number() {
     }
     (void)moran;
 }
+
+void encode_utf8_codepoint() {
+    unsigned int codepoints[4] = {0x24u, 0xA2u, 0x20ACu, 0x10348u}; std::vector<unsigned int> out;
+    for (unsigned int cp : codepoints) {
+        if (cp < 0x80u) {
+            out.push_back(cp);
+        } else if (cp < 0x800u) {
+            out.push_back(0xC0u | (cp >> 6));
+            out.push_back(0x80u | (cp & 0x3Fu));
+        } else if (cp < 0x10000u) {
+            out.push_back(0xE0u | (cp >> 12));
+            out.push_back(0x80u | ((cp >> 6) & 0x3Fu));
+            out.push_back(0x80u | (cp & 0x3Fu));
+        } else {
+            out.push_back(0xF0u | (cp >> 18));
+            out.push_back(0x80u | ((cp >> 12) & 0x3Fu));
+            out.push_back(0x80u | ((cp >> 6) & 0x3Fu));
+            out.push_back(0x80u | (cp & 0x3Fu));
+        }
+    }
+    std::size_t result = out.size();
+    (void)result;
+}
+
+void compute_second_largest() {
+    int arr[9] = {12, 35, 1, 10, 34, 35, 1, 20, 34};
+    int largest = arr[0], second = -2147483647;
+    for (int v : arr) {
+        if (v > largest) { second = largest; largest = v; }
+        else if (v < largest && v > second) second = v;
+    }
+    (void)second;
+}
