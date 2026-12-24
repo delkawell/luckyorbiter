@@ -16,6 +16,8 @@ static void run_ops() {
     count_sign_changes();
     replace_digits_with_shifted_letters();
     test_points_same_side();
+    reduce_matrix_row_echelon();
+    detect_moran_number();
 }
 
 int main() {

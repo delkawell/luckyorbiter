@@ -106,3 +106,38 @@ void test_points_same_side() {
     int result = same_side;
     (void)result;
 }
+
+void reduce_matrix_row_echelon() {
+    std::vector<std::vector<long long>> m = {{2, 1, -1, 8}, {-3, -1, 2, -11}, {-2, 1, 2, -3}};
+    int rows = 3, cols = 4, pivot_row = 0;
+    for (int col = 0; col < cols && pivot_row < rows; ++col) {
+        int sel = pivot_row;
+        while (sel < rows && m[sel][col] == 0) sel++;
+        if (sel == rows) continue;
+        std::swap(m[sel], m[pivot_row]);
+        for (int r = pivot_row + 1; r < rows; ++r) {
+            if (m[r][col] == 0) continue;
+            long long a = m[pivot_row][col], b = m[r][col];
+            for (int c = col; c < cols; ++c) m[r][c] = m[r][c] * a - m[pivot_row][c] * b;
+        }
+        pivot_row++;
+    }
+    long long result = pivot_row;
+    for (int r = 0; r < rows; ++r) result = result * 100 + (m[r][r] % 100 + 100) % 100;
+    (void)result;
+}
+
+void detect_moran_number() {
+    int n = 186;
+    int s = 0;
+    for (int t = n; t > 0; t /= 10) s += t % 10;
+    bool moran = false;
+    if (s > 0 && n % s == 0) {
+        int q = n / s;
+        moran = q > 1;
+        for (int d = 2; d * d <= q; ++d) {
+            if (q % d == 0) moran = false;
+        }
+    }
+    (void)moran;
+}

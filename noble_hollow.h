@@ -13,5 +13,7 @@ void detect_semiprime();
 void count_sign_changes();
 void replace_digits_with_shifted_letters();
 void test_points_same_side();
+void reduce_matrix_row_echelon();
+void detect_moran_number();
 
 #endif
