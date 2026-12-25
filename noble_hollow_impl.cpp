@@ -204,3 +204,30 @@ void make_change_min_coins_dp() {
     int result = best[target];
     (void)result;
 }
+
+void double_triangle_area() {
+    long long ax = 0, ay = 0;
+    long long bx = 6, by = 1;
+    long long cx = 2, cy = 5;
+    long long twice = (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
+    if (twice < 0) {
+        twice = -twice;
+    }
+    long long result = twice;
+    (void)result;
+}
+
+void solve_chinese_remainder_system() {
+    long long remainders[3] = {2, 3, 2};
+    long long moduli[3] = {3, 5, 7};
+    long long x = remainders[0], step = moduli[0];
+    for (int i = 1; i < 3; ++i) {
+        int guard = 0;
+        while (x % moduli[i] != remainders[i] && guard < 1000) {
+            x += step;
+            ++guard;
+        }
+        step *= moduli[i];
+    }
+    (void)x;
+}
