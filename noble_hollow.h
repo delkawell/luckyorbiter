@@ -17,5 +17,7 @@ void reduce_matrix_row_echelon();
 void detect_moran_number();
 void encode_utf8_codepoint();
 void compute_second_largest();
+void check_fermat_little_theorem();
+void make_change_min_coins_dp();
 
 #endif

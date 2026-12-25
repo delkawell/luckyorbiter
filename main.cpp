@@ -20,6 +20,8 @@ static void run_ops() {
     detect_moran_number();
     encode_utf8_codepoint();
     compute_second_largest();
+    check_fermat_little_theorem();
+    make_change_min_coins_dp();
 }
 
 int main() {
