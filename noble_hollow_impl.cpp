@@ -81,17 +81,6 @@ void count_sign_changes() {
     (void)changes;
 }
 
-void replace_digits_with_shifted_letters() {
-    std::string s = "a1c1e1";
-    for (std::size_t i = 1; i < s.size(); i += 2) {
-        if (s[i] >= '0' && s[i] <= '9') {
-            int shifted = s[i - 1] + (s[i] - '0');
-            s[i] = static_cast<char>(shifted > 'z' ? 'z' : shifted);
-        }
-    }
-    (void)s;
-}
-
 void test_points_same_side() {
     long long ax = 0, ay = 0, bx = 6, by = 2;
     long long pairs[3][4] = {{1, 3, 2, 4}, {1, 3, 4, -1}, {3, 1, 0, 5}};
