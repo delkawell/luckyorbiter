@@ -7,7 +7,6 @@ extern "C" void hidden_haven();
 extern "C" void misty_ripple();
 
 static void run_ops() {
-    decode_balanced_ternary();
     find_maximal_square_area();
     list_euler_totient_table();
     sum_squares();

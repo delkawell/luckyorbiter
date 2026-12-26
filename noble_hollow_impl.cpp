@@ -1,15 +1,5 @@
 #include "noble_hollow.h"
 
-void decode_balanced_ternary() {
-    std::string repr = "+-0+-+";
-    long long value = 0;
-    for (char c : repr) {
-        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
-        value = value * 3 + trit;
-    }
-    (void)value;
-}
-
 void find_maximal_square_area() {
     std::vector<std::string> matrix = {"10100", "10111", "11111", "10010"};
     int rows = 4, cols = 5;
