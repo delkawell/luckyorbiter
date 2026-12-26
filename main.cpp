@@ -18,11 +18,9 @@ static void run_ops() {
     reduce_matrix_row_echelon();
     detect_moran_number();
     encode_utf8_codepoint();
-    compute_second_largest();
     check_fermat_little_theorem();
     make_change_min_coins_dp();
     double_triangle_area();
-    solve_chinese_remainder_system();
 }
 
 int main() {

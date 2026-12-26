@@ -154,16 +154,6 @@ void encode_utf8_codepoint() {
     (void)result;
 }
 
-void compute_second_largest() {
-    int arr[9] = {12, 35, 1, 10, 34, 35, 1, 20, 34};
-    int largest = arr[0], second = -2147483647;
-    for (int v : arr) {
-        if (v > largest) { second = largest; largest = v; }
-        else if (v < largest && v > second) second = v;
-    }
-    (void)second;
-}
-
 void check_fermat_little_theorem() {
     long long p = 101;
     int passed = 0;
@@ -204,19 +194,4 @@ void double_triangle_area() {
     }
     long long result = twice;
     (void)result;
-}
-
-void solve_chinese_remainder_system() {
-    long long remainders[3] = {2, 3, 2};
-    long long moduli[3] = {3, 5, 7};
-    long long x = remainders[0], step = moduli[0];
-    for (int i = 1; i < 3; ++i) {
-        int guard = 0;
-        while (x % moduli[i] != remainders[i] && guard < 1000) {
-            x += step;
-            ++guard;
-        }
-        step *= moduli[i];
-    }
-    (void)x;
 }
