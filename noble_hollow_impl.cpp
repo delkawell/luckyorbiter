@@ -60,26 +60,6 @@ void count_sign_changes() {
     (void)changes;
 }
 
-void reduce_matrix_row_echelon() {
-    std::vector<std::vector<long long>> m = {{2, 1, -1, 8}, {-3, -1, 2, -11}, {-2, 1, 2, -3}};
-    int rows = 3, cols = 4, pivot_row = 0;
-    for (int col = 0; col < cols && pivot_row < rows; ++col) {
-        int sel = pivot_row;
-        while (sel < rows && m[sel][col] == 0) sel++;
-        if (sel == rows) continue;
-        std::swap(m[sel], m[pivot_row]);
-        for (int r = pivot_row + 1; r < rows; ++r) {
-            if (m[r][col] == 0) continue;
-            long long a = m[pivot_row][col], b = m[r][col];
-            for (int c = col; c < cols; ++c) m[r][c] = m[r][c] * a - m[pivot_row][c] * b;
-        }
-        pivot_row++;
-    }
-    long long result = pivot_row;
-    for (int r = 0; r < rows; ++r) result = result * 100 + (m[r][r] % 100 + 100) % 100;
-    (void)result;
-}
-
 void detect_moran_number() {
     int n = 186;
     int s = 0;
@@ -93,29 +73,6 @@ void detect_moran_number() {
         }
     }
     (void)moran;
-}
-
-void encode_utf8_codepoint() {
-    unsigned int codepoints[4] = {0x24u, 0xA2u, 0x20ACu, 0x10348u}; std::vector<unsigned int> out;
-    for (unsigned int cp : codepoints) {
-        if (cp < 0x80u) {
-            out.push_back(cp);
-        } else if (cp < 0x800u) {
-            out.push_back(0xC0u | (cp >> 6));
-            out.push_back(0x80u | (cp & 0x3Fu));
-        } else if (cp < 0x10000u) {
-            out.push_back(0xE0u | (cp >> 12));
-            out.push_back(0x80u | ((cp >> 6) & 0x3Fu));
-            out.push_back(0x80u | (cp & 0x3Fu));
-        } else {
-            out.push_back(0xF0u | (cp >> 18));
-            out.push_back(0x80u | ((cp >> 12) & 0x3Fu));
-            out.push_back(0x80u | ((cp >> 6) & 0x3Fu));
-            out.push_back(0x80u | (cp & 0x3Fu));
-        }
-    }
-    std::size_t result = out.size();
-    (void)result;
 }
 
 void check_fermat_little_theorem() {

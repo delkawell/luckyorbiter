@@ -12,9 +12,7 @@ static void run_ops() {
     sum_squares();
     compute_cumulative_distribution();
     count_sign_changes();
-    reduce_matrix_row_echelon();
     detect_moran_number();
-    encode_utf8_codepoint();
     check_fermat_little_theorem();
     make_change_min_coins_dp();
     double_triangle_area();
