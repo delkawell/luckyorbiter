@@ -11,9 +11,7 @@ static void run_ops() {
     list_euler_totient_table();
     sum_squares();
     compute_cumulative_distribution();
-    detect_semiprime();
     count_sign_changes();
-    test_points_same_side();
     reduce_matrix_row_echelon();
     detect_moran_number();
     encode_utf8_codepoint();

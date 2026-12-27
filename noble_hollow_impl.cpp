@@ -48,17 +48,6 @@ void compute_cumulative_distribution() {
     (void)below_median_fraction;
 }
 
-void detect_semiprime() {
-    int n = 91;
-    int omega = 0, rest = n;
-    for (int p = 2; p * p <= rest && omega <= 2; ++p) {
-        while (rest % p == 0) { rest /= p; ++omega; }
-    }
-    if (rest > 1) ++omega;
-    bool semiprime = (omega == 2);
-    (void)semiprime;
-}
-
 void count_sign_changes() {
     std::vector<int> series = {3, -1, -2, 4, 0, 5, -6, -7, 8};
     int changes = 0, last_sign = 0;
@@ -69,21 +58,6 @@ void count_sign_changes() {
         last_sign = sign;
     }
     (void)changes;
-}
-
-void test_points_same_side() {
-    long long ax = 0, ay = 0, bx = 6, by = 2;
-    long long pairs[3][4] = {{1, 3, 2, 4}, {1, 3, 4, -1}, {3, 1, 0, 5}};
-    int same_side = 0;
-    for (int i = 0; i < 3; ++i) {
-        long long c1 = (bx - ax) * (pairs[i][1] - ay) - (by - ay) * (pairs[i][0] - ax);
-        long long c2 = (bx - ax) * (pairs[i][3] - ay) - (by - ay) * (pairs[i][2] - ax);
-        if ((c1 > 0 && c2 > 0) || (c1 < 0 && c2 < 0)) {
-            ++same_side;
-        }
-    }
-    int result = same_side;
-    (void)result;
 }
 
 void reduce_matrix_row_echelon() {
