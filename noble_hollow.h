@@ -13,5 +13,7 @@ void detect_moran_number();
 void check_fermat_little_theorem();
 void make_change_min_coins_dp();
 void double_triangle_area();
+void decode_balanced_ternary();
+void replace_digits_with_shifted_letters();
 
 #endif

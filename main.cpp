@@ -16,6 +16,8 @@ static void run_ops() {
     check_fermat_little_theorem();
     make_change_min_coins_dp();
     double_triangle_area();
+    decode_balanced_ternary();
+    replace_digits_with_shifted_letters();
 }
 
 int main() {
