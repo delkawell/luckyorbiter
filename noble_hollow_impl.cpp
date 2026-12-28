@@ -75,21 +75,6 @@ void detect_moran_number() {
     (void)moran;
 }
 
-void check_fermat_little_theorem() {
-    long long p = 101;
-    int passed = 0;
-    for (long long a = 1; a < p; ++a) {
-        long long result = 1, base = a, e = p - 1;
-        while (e > 0) {
-            if (e % 2) result = result * base % p;
-            base = base * base % p;
-            e /= 2;
-        }
-        if (result == 1) ++passed;
-    }
-    (void)passed;
-}
-
 void make_change_min_coins_dp() {
     std::vector<int> denominations = {1, 3, 4, 7};
     int target = 29;
@@ -115,14 +100,4 @@ void double_triangle_area() {
     }
     long long result = twice;
     (void)result;
-}
-
-void decode_balanced_ternary() {
-    std::string repr = "+-0+-+";
-    long long value = 0;
-    for (char c : repr) {
-        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
-        value = value * 3 + trit;
-    }
-    (void)value;
 }

@@ -10,9 +10,7 @@ void sum_squares();
 void compute_cumulative_distribution();
 void count_sign_changes();
 void detect_moran_number();
-void check_fermat_little_theorem();
 void make_change_min_coins_dp();
 void double_triangle_area();
-void decode_balanced_ternary();
 
 #endif

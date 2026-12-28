@@ -13,10 +13,8 @@ static void run_ops() {
     compute_cumulative_distribution();
     count_sign_changes();
     detect_moran_number();
-    check_fermat_little_theorem();
     make_change_min_coins_dp();
     double_triangle_area();
-    decode_balanced_ternary();
 }
 
 int main() {
