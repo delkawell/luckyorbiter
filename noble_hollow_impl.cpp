@@ -62,15 +62,3 @@ void detect_moran_number() {
     }
     (void)moran;
 }
-
-void double_triangle_area() {
-    long long ax = 0, ay = 0;
-    long long bx = 6, by = 1;
-    long long cx = 2, cy = 5;
-    long long twice = (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
-    if (twice < 0) {
-        twice = -twice;
-    }
-    long long result = twice;
-    (void)result;
-}

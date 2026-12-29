@@ -9,6 +9,5 @@ void list_euler_totient_table();
 void sum_squares();
 void count_sign_changes();
 void detect_moran_number();
-void double_triangle_area();
 
 #endif

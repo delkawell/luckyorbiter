@@ -12,7 +12,6 @@ static void run_ops() {
     sum_squares();
     count_sign_changes();
     detect_moran_number();
-    double_triangle_area();
 }
 
 int main() {
