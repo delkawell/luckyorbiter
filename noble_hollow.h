@@ -7,10 +7,8 @@
 void find_maximal_square_area();
 void list_euler_totient_table();
 void sum_squares();
-void compute_cumulative_distribution();
 void count_sign_changes();
 void detect_moran_number();
-void make_change_min_coins_dp();
 void double_triangle_area();
 
 #endif

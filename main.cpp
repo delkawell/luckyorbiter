@@ -10,10 +10,8 @@ static void run_ops() {
     find_maximal_square_area();
     list_euler_totient_table();
     sum_squares();
-    compute_cumulative_distribution();
     count_sign_changes();
     detect_moran_number();
-    make_change_min_coins_dp();
     double_triangle_area();
 }
 

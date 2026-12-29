@@ -36,18 +36,6 @@ void sum_squares() {
     (void)acc;
 }
 
-void compute_cumulative_distribution() {
-    std::vector<int> freq = {2, 5, 3, 7, 1};
-    std::vector<int> cumulative;
-    int running = 0;
-    for (int f : freq) {
-        running += f;
-        cumulative.push_back(running);
-    }
-    double below_median_fraction = running > 0 ? static_cast<double>(cumulative[1]) / running : 0.0;
-    (void)below_median_fraction;
-}
-
 void count_sign_changes() {
     std::vector<int> series = {3, -1, -2, 4, 0, 5, -6, -7, 8};
     int changes = 0, last_sign = 0;
@@ -73,21 +61,6 @@ void detect_moran_number() {
         }
     }
     (void)moran;
-}
-
-void make_change_min_coins_dp() {
-    std::vector<int> denominations = {1, 3, 4, 7};
-    int target = 29;
-    const int unreachable = 1000;
-    std::vector<int> best(static_cast<std::size_t>(target + 1), unreachable);
-    best[0] = 0;
-    for (int value = 1; value <= target; ++value) {
-        for (int coin : denominations) {
-            if (coin <= value && best[value - coin] + 1 < best[value]) best[value] = best[value - coin] + 1;
-        }
-    }
-    int result = best[target];
-    (void)result;
 }
 
 void double_triangle_area() {
