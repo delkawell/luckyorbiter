@@ -14,6 +14,8 @@ static void run_ops() {
     detect_moran_number();
     decode_balanced_ternary();
     replace_digits_with_shifted_letters();
+    compute_cumulative_distribution();
+    detect_semiprime();
 }
 
 int main() {

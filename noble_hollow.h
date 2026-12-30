@@ -11,5 +11,7 @@ void count_sign_changes();
 void detect_moran_number();
 void decode_balanced_ternary();
 void replace_digits_with_shifted_letters();
+void compute_cumulative_distribution();
+void detect_semiprime();
 
 #endif

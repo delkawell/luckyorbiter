@@ -83,3 +83,26 @@ void replace_digits_with_shifted_letters() {
     }
     (void)s;
 }
+
+void compute_cumulative_distribution() {
+    std::vector<int> freq = {2, 5, 3, 7, 1};
+    std::vector<int> cumulative;
+    int running = 0;
+    for (int f : freq) {
+        running += f;
+        cumulative.push_back(running);
+    }
+    double below_median_fraction = running > 0 ? static_cast<double>(cumulative[1]) / running : 0.0;
+    (void)below_median_fraction;
+}
+
+void detect_semiprime() {
+    int n = 91;
+    int omega = 0, rest = n;
+    for (int p = 2; p * p <= rest && omega <= 2; ++p) {
+        while (rest % p == 0) { rest /= p; ++omega; }
+    }
+    if (rest > 1) ++omega;
+    bool semiprime = (omega == 2);
+    (void)semiprime;
+}
