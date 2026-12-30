@@ -9,5 +9,7 @@ void list_euler_totient_table();
 void sum_squares();
 void count_sign_changes();
 void detect_moran_number();
+void decode_balanced_ternary();
+void replace_digits_with_shifted_letters();
 
 #endif
