@@ -120,3 +120,24 @@ void reduce_matrix_row_echelon() {
     for (int r = 0; r < rows; ++r) result = result * 100 + (m[r][r] % 100 + 100) % 100;
     (void)result;
 }
+
+void decode_balanced_ternary() {
+    std::string repr = "+-0+-+";
+    long long value = 0;
+    for (char c : repr) {
+        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
+        value = value * 3 + trit;
+    }
+    (void)value;
+}
+
+void replace_digits_with_shifted_letters() {
+    std::string s = "a1c1e1";
+    for (std::size_t i = 1; i < s.size(); i += 2) {
+        if (s[i] >= '0' && s[i] <= '9') {
+            int shifted = s[i - 1] + (s[i] - '0');
+            s[i] = static_cast<char>(shifted > 'z' ? 'z' : shifted);
+        }
+    }
+    (void)s;
+}
