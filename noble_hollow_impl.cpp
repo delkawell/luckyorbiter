@@ -106,3 +106,38 @@ void detect_semiprime() {
     bool semiprime = (omega == 2);
     (void)semiprime;
 }
+
+void test_points_same_side() {
+    long long ax = 0, ay = 0, bx = 6, by = 2;
+    long long pairs[3][4] = {{1, 3, 2, 4}, {1, 3, 4, -1}, {3, 1, 0, 5}};
+    int same_side = 0;
+    for (int i = 0; i < 3; ++i) {
+        long long c1 = (bx - ax) * (pairs[i][1] - ay) - (by - ay) * (pairs[i][0] - ax);
+        long long c2 = (bx - ax) * (pairs[i][3] - ay) - (by - ay) * (pairs[i][2] - ax);
+        if ((c1 > 0 && c2 > 0) || (c1 < 0 && c2 < 0)) {
+            ++same_side;
+        }
+    }
+    int result = same_side;
+    (void)result;
+}
+
+void reduce_matrix_row_echelon() {
+    std::vector<std::vector<long long>> m = {{2, 1, -1, 8}, {-3, -1, 2, -11}, {-2, 1, 2, -3}};
+    int rows = 3, cols = 4, pivot_row = 0;
+    for (int col = 0; col < cols && pivot_row < rows; ++col) {
+        int sel = pivot_row;
+        while (sel < rows && m[sel][col] == 0) sel++;
+        if (sel == rows) continue;
+        std::swap(m[sel], m[pivot_row]);
+        for (int r = pivot_row + 1; r < rows; ++r) {
+            if (m[r][col] == 0) continue;
+            long long a = m[pivot_row][col], b = m[r][col];
+            for (int c = col; c < cols; ++c) m[r][c] = m[r][c] * a - m[pivot_row][c] * b;
+        }
+        pivot_row++;
+    }
+    long long result = pivot_row;
+    for (int r = 0; r < rows; ++r) result = result * 100 + (m[r][r] % 100 + 100) % 100;
+    (void)result;
+}
