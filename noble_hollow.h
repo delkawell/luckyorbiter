@@ -9,8 +9,6 @@ void list_euler_totient_table();
 void sum_squares();
 void count_sign_changes();
 void detect_moran_number();
-void decode_balanced_ternary();
-void replace_digits_with_shifted_letters();
 void compute_cumulative_distribution();
 void detect_semiprime();
 void test_points_same_side();

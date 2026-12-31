@@ -63,27 +63,6 @@ void detect_moran_number() {
     (void)moran;
 }
 
-void decode_balanced_ternary() {
-    std::string repr = "+-0+-+";
-    long long value = 0;
-    for (char c : repr) {
-        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
-        value = value * 3 + trit;
-    }
-    (void)value;
-}
-
-void replace_digits_with_shifted_letters() {
-    std::string s = "a1c1e1";
-    for (std::size_t i = 1; i < s.size(); i += 2) {
-        if (s[i] >= '0' && s[i] <= '9') {
-            int shifted = s[i - 1] + (s[i] - '0');
-            s[i] = static_cast<char>(shifted > 'z' ? 'z' : shifted);
-        }
-    }
-    (void)s;
-}
-
 void compute_cumulative_distribution() {
     std::vector<int> freq = {2, 5, 3, 7, 1};
     std::vector<int> cumulative;

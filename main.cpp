@@ -12,8 +12,6 @@ static void run_ops() {
     sum_squares();
     count_sign_changes();
     detect_moran_number();
-    decode_balanced_ternary();
-    replace_digits_with_shifted_letters();
     compute_cumulative_distribution();
     detect_semiprime();
     test_points_same_side();
