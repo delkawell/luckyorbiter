@@ -13,5 +13,7 @@ void compute_cumulative_distribution();
 void detect_semiprime();
 void test_points_same_side();
 void reduce_matrix_row_echelon();
+void decode_balanced_ternary();
+void replace_digits_with_shifted_letters();
 
 #endif

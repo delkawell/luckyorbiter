@@ -16,6 +16,8 @@ static void run_ops() {
     detect_semiprime();
     test_points_same_side();
     reduce_matrix_row_echelon();
+    decode_balanced_ternary();
+    replace_digits_with_shifted_letters();
 }
 
 int main() {
